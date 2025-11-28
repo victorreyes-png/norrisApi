@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: norrisApi
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/usuarios
+    username: postgres
+    password: 123456
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
